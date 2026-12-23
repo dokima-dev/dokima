@@ -7,6 +7,7 @@
 - Python 3.12. Run the tests with `pytest -q`; tests live in `tests/`.
 - Never change `.github/workflows/`, `dokima/card.py` or `dokima/roles/` unless the issue explicitly asks.
 - Keep changes small. Add no dependencies unless the issue asks.
+- Always think of Dokima as installed on other repos (portability): never tune rules, rubrics or prompts to Dokima's own codebase or app.
 - Read this whole file and every topic file it links before changing how Dokima works.
 - Whenever an agent or assistant refers the owner to an issue or pull request, it writes the number as a clickable link followed by a few plain words saying what it is about, e.g. [#289](https://github.com/dokima-dev/dokima/issues/289) (raises and answers). Never a bare number.
 
